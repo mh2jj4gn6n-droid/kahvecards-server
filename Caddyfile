@@ -1,0 +1,4 @@
+# Ücretsiz HTTPS sertifikası (Let's Encrypt) otomatik alınır; oyun wss://DOMAIN/ws adresine bağlanır.
+{$DOMAIN} {
+	reverse_proxy kahvecards:5080
+}
